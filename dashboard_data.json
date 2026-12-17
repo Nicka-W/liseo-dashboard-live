@@ -1,15 +1,15 @@
 {
   "meta": {
     "workbookName": "Liseo Assemblies Master Sheet.xlsm",
-    "generatedAt": "2026-11-04T10:25:20.469524+00:00",
-    "generatedAtLabel": "04 Nov 2026 10:25 UTC",
-    "sourceModifiedAt": "2026-11-04T10:07:27+00:00",
+    "generatedAt": "2026-12-17T09:48:10.316900+00:00",
+    "generatedAtLabel": "17 Dec 2026 09:48 UTC",
+    "sourceModifiedAt": "2026-12-17T08:30:25+00:00",
     "sourceSheet": "Production Data"
   },
   "stats": {
-    "rows": 1628,
-    "totalUnits": 1643,
-    "totalPoints": 3059.0,
+    "rows": 1630,
+    "totalUnits": 1645,
+    "totalPoints": 3063.0,
     "techCount": 8,
     "activeTechCount": 1
   },
@@ -14664,6 +14664,24 @@
       "moNum": 11,
       "u": 1,
       "p": 2.0,
+      "s": "Active"
+    },
+    {
+      "tech": "Talent Mutanda",
+      "yr": 2026,
+      "mo": "Nov",
+      "moNum": 11,
+      "u": 1,
+      "p": 1.5,
+      "s": "Active"
+    },
+    {
+      "tech": "Talent Mutanda",
+      "yr": 2026,
+      "mo": "Dec",
+      "moNum": 12,
+      "u": 1,
+      "p": 2.5,
       "s": "Active"
     }
   ]
